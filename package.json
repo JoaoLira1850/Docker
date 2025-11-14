@@ -1,0 +1,11 @@
+{
+  "name": "node_docker_app",
+  "version": "1.0.0",
+  "description": "Aplicação web Node.js com Docker que gera data.json com a data/hora local.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
